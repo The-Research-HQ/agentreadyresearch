@@ -1,0 +1,13 @@
+{
+  "name": "agentreadyresearch",
+  "displayName": "Agent Ready Research",
+  "version": "1.1.0",
+  "description": "Sourced records on agent-ready software from Agent Ready Research: check if an AI agent can operate a product and what a test costs.",
+  "author": {
+    "name": "The Research HQ",
+    "email": "editors@theresearchhq.com"
+  },
+  "homepage": "https://agentreadyresearch.com/tools/mcp-server/",
+  "license": "MIT",
+  "privacyPolicyUrl": "https://agentreadyresearch.com/privacy/"
+}

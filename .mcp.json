@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "agentreadyresearch": {
+      "type": "http",
+      "url": "https://agentreadyresearch.com/mcp"
+    }
+  }
+}
